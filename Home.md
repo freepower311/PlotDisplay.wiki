@@ -20,7 +20,9 @@
      ...
      [значение x]\t[значение y]
     
+Проект выполнен в среде разработки Qt.
 
+Используется free to use библиотека QCustomPlot (http://www.qcustomplot.com).
 
 
 
